@@ -36,3 +36,4 @@ bố cục 1 website : cái này không quy định mỗi ng sẽ có 1 cách th
 </body>
 </html>
 ```
+trong khi xây dựng giao diện chú ý : độc lập các chức năng riêng thì nên để trong các khối riêng
