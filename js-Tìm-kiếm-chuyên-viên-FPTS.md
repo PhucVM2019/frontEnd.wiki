@@ -1,3 +1,4 @@
+### phần js
 ```js
 
 //2019-07-22 15:35:38 PhucVM
@@ -736,4 +737,255 @@ function $$(id) { return document.getElementById(id); }
     this.initForm();
 })();
 
+```
+/// phần view
+```cshtml
+@using PagedList.Mvc;
+@using WebApp.Models;
+
+@{
+    /**/
+
+    ViewBag.Title = "SearchAdvisorys";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    var listData = ViewBag.DatalistBrocker as List<BrokerProfile>;
+    var listMyAviceinvest = ViewBag.DataMyListAviceinvest as List<MyListAviceinvest>;
+    var InvestingtypeName = ViewBag.DataOption as List<BrokerProfile>;
+
+    int count = 0;
+
+    <script>
+        var adress = "@ViewBag.Address";
+
+        var countBroker = "@ViewBag.countGetbroker";  //js gọi số lượng broker
+    </script>
+}
+
+<style>
+    #message_status {
+        color: red;
+        font-size: 15px;
+        padding: 0px;
+        margin: 0px;
+        text-align: center;
+    }
+</style>
+
+<section class="fpts-body">
+    @if (listMyAviceinvest != null && listMyAviceinvest.Count() > 0)
+    {
+        <article class="list--chuyenviens" id="@listMyAviceinvest.Count();">
+            <div class="container fix-container">
+                <div class="row">
+                    <div class="content-list--chuyenvien">
+                        <div class="list-of--me">
+                            <p>Chuyên viên tư vấn của tôi</p>
+                        </div>
+                        <table class="table table-customize table-responsive table-list--ofme">
+                            <thead>
+                                <tr>
+                                    <th>Danh sách tư vấn viên</th>
+                                    <th>Phí tư vấn</th>
+                                    <th>Thời gian</th>
+                                    <th>Hủy</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+
+                                @foreach (var item in listMyAviceinvest)
+                                {
+
+                                    <tr class="tr-title">
+                                        <td data-title="Danh sách tư vấn viên">
+                                            <div class="content-img">
+                                                @{
+                                                    var strImageRedis = "data:image/png;base64," + item.ImageRedisLib;
+                                                    if (item.ImageRedisLib == "")
+                                                    {
+                                                        strImageRedis = "data:image/png;base64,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";
+                                                    }
+                                                }
+                                                <img src="@strImageRedis" alt="@item.abrokercde.ToLower()">
+                                            </div>
+                                            <div class="content-name">
+
+                                                <p>@item.abrokername</p>
+                                            </div>
+                                        </td>
+                                        <td data-title="Phí tư vấn">
+                                            <div class="content-feename">
+                                                <p class="table-coment--broker"> @item.apackfeename</p>
+                                            </div>
+                                        </td>
+                                        <td data-title="Thời gian">
+                                            <div class="content-feename">
+                                                <p class="table-coment--broker">
+                                                    đến @item.ATODATE
+                                                </p>
+                                            </div>
+                                        </td>
+                                        <td data-title="Hủy" data-code="@item.dahuy">
+                                            @if (item.dahuy == "0")
+                                            {
+                                                <div class="img-remove btn-click--modal" data-usercode="@item.acustaccount" data-apackfeeid="@item.apackfeeid" data-brokercode="@item.abrokercde" data-atblid="@item.p_atblid" data-statusFee="@item.StatusFee" data-method="@item.Amethods"></div>
+                                            }
+                                            else if (item.dahuy == "1")
+                                            {
+                                                //cha lam j ca
+                                            }
+                                        </td>
+
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            <div id="ShowDeleteService" class="ShowDeleteService fixModel">
+                <div class="back-modal" id="modalbk"></div>
+                <div class="container fix-container">
+                    <div class="modal-show--content">
+                        <div class="modal-contents">
+                            <div class="modal-header header-modal--top">
+
+                                <h4 class="modal-title">Hủy Dịch Vụ</h4>
+                            </div>
+                            <div class="modal-body content-modal--body">
+                                <h2>cảm ơn quý khách </h2>
+                                <h2>đã sử dụng dịch vụ tư vấn đầu tư của fpts</h2>
+                                <form id="modalCancel">
+                                    <input type="text" value="" name="acustaccount" id="aclientcode" hidden /> @*số tài khoản*@
+                                    <input type="text" value="" name="apackfeeid" id="apackfeecode" hidden /> @*mã gói phí *@
+                                    <input type="text" value="" name="abrokercde" id="brokerid" hidden /> @*id broker*@
+                                    <input type="text" value="" name="personaccount" id="aclientid" hidden /> @*người hủy -  mặc định số tài khoản*@
+                                    <input type="text" value="" name="p_atblid" id="atblid" hidden />
+                                    <input type="text" value="" name="StatusFee" id="statusFee" hidden />
+                                    <input type="text" value="" name="FloorPhone" id="FloorPhone" hidden />
+                                    <input type="text" value="" name="" id="methods" hidden />
+                                    <p>Hãy cho chúng tôi đánh giá của bạn về dịch vụ này</p>
+                                    <textarea class="form-control form-input-danhgia" rows="5" id="comment" name="opinion" placeholder="Ý kiến của bạn?" maxlength="493"></textarea>
+
+                                    <p class="note" id="noteCane"></p>
+                                    <div class="btn-pass">
+                                        <div class="Pass-k pass-cant">
+                                            <i class="fa fa-key key-pass--eztvdt" aria-hidden="true"></i>
+                                            <input type="password" name="TradingPasswordtvdt" id="TradingPasswordtvdt" placeholder="Nhập mật khẩu ở đây" value="" class="form-control form-input--pass fpts-tradding--pass" autocomplete="off">
+                                        </div>
+                                        <div name="" class="btn btn-xacnhan btn-xacnhan--huydk" id="CancelRegistration">Xác Nhận</div>
+                                        <button type="button" class="btn btn-huydichvu close-daily" id="CloseModal">Đóng</button>
+                                        @*  onclick="ajaxSubmit()" *@
+                                    </div>
+                                    <div>
+                                        <input type="hidden" id="status_mes" />
+                                        <p id="message_status"></p>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </article>
+    }
+
+
+    <article class="Content-list--chuyenvien">
+        <div class="container fix-container">
+            <div class="row">
+                <div class="title">
+                    <p>Tìm kiếm chuyên viên tư vấn</p>
+                </div>
+
+                <div class="content-list--search">
+                    <from id="searchbroker">
+                        <input type="number" value="1" id="pageIndexSearch" name="pageindex" hidden />
+                        <ul>
+                            <li><input type="text" placeholder="Tên chuyên viên tư vấn" name="abrokername" id="InputName" class="search-name form-control search-input--timkiem"></li>
+                            <li>
+                                <select class="form-control search-truongphai search-input--timkiem" id="SlCareSearch" name="investingtypecde">
+                                    @if (InvestingtypeName != null && InvestingtypeName.Count > 0)
+                                    {
+                                        <option value="">Tất cả</option>
+                                        foreach (var item in InvestingtypeName)
+                                        {
+
+                                            <option value="@item.TYPECDE">@item.ATITLE_VN</option>
+
+                                            count = count + 1;
+                                        }
+                                    }
+                                </select>
+                            </li>
+                            <li>
+                                <select class="form-control search-Kinhnghiem search-input--timkiem" id="SlRankSearch" name="ayearofcert">
+                                    <option value="">Tất cả</option>
+                                    <option value="0">1 đến 2 năm</option>
+                                    <option value="1">3 đến 5 năm</option>
+                                    <option value="2">6 đến 10 năm</option>
+                                    <option value="3">Trên 10 năm</option>
+                                </select>
+                            </li>
+                            <li>
+                                <select class="form-control search-chinhanh search-input--timkiem" id="SlAddressSearch" name="acost">
+                                    <option value="all">Tất cả</option>
+                                    <option value="HN">Hà Nội</option>
+                                    <option value="HCM">Hồ Chí Minh</option>
+                                    <option value="DN">Đà Nẵng</option>
+
+                                </select>
+                            </li>
+                            <li>
+                                <div class="btnSearchChuyenvien search-input--timkiem" id="btnSearch">
+                                    <span>Tìm kiếm</span>
+                                </div>
+                            </li>
+                        </ul>
+                        <input type="text" name="ayearofcertmin" id="ayearofmin" value="" hidden />
+                        <input type="text" name="ayearofcertmax" id="ayearofmax" value="" hidden />
+                    </from>
+                </div>
+
+                <div class="title-list" id="titleNote">
+                    <p>Danh sách Tư vấn viên đề xuất <span class="count-search">(@ViewBag.countGetbroker)</span></p>
+                </div>
+                <article class="content-list--tuvan" id="searchData">
+                </article>
+                <div class="index-number--page">
+                    @*
+                        1 : khi click tìm kiếm thì sẽ gán value mà người dùng chọn đổ data vào from ở đây
+                        để sử lý sự kiện xem thêm cho phần tìm kiếm.
+                        2 : khi ko thực hiện tìm kiếm mà vẫn chọn xem thêm thì gán value mặc định cho data
+                        trong from ở đây
+                        dựa vào 1 để phân biệt vs 2.
+                    *@
+
+                    <form id="pageIndex" class="from-Get--IndexPage">
+                        <input type="number" id="pageIndexAdd" name="pageindex" />
+                        <input type="text" id="abrokernamemore" name="abrokername" />
+                        <input type="text" id="investingtypemore" name="investingtypecde" />
+                        <input type="text" id="ayearofcertmoremin" name="ayearofcertmin" />
+                        <input type="text" id="ayearofcertmoremax" name="ayearofcertmax" />
+                        <input type="text" id="acostmore" name="acost" />
+                    </form>
+                </div>
+
+                <div class="btn-click-showrow">
+                    <a id="btnClickShowRow" class="btn btn-click-showrows" style="display:none">Xem thêm</a>
+                    <span class="loadingData" style="display:block"></span>
+                </div>
+            </div>
+        </div>
+    </article>
+</section>
+<!-- 2019-07-22 15:35:38 PhucVM-->
+@section timkiemchuyenvien{
+    @{
+        Random rnd = new Random();
+        int Random_Number = rnd.Next(1000000000);
+    }
+
+    <script src="~/Public/js/fpts-timkiemchuyenvien.js?v=@Random_Number"></script>
+    <script src="~/Public/js/fpts-getBrocker.js"></script>
+}
 ```
