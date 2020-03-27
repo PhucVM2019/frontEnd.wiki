@@ -1,0 +1,40 @@
+```js
+(function () {
+    //2020-03-26 15:35:38 PhucVM
+    function cutText() {
+        // lay du lieu tu cookie
+        getCookie = function (name) {
+            var matches = document.cookie.match(new RegExp(
+                "(?:^|; )" + name.replace(/([\.$?*|{}\(\)\[\]\\\/\+^])/g, '\\$1') + "=([^;]*)"
+            ))
+            return matches ? decodeURIComponent(matches[1]) : undefined
+        }
+        //set
+        setCookie = function (name, data) {
+            var expDate = new Date();
+            expDate.setTime(expDate.getTime() + 30 * 24 * 60 * 60 *1000);
+            document.cookie = name + '=' + data + ';expires=' + expDate.toGMTString() + 'path=/';
+        }
+
+        //gán 
+        if (getCookie("datecount") != null) {
+            $('#counttext').html(getCookie("datecount"));
+            var string_date = $('#counttext').text();
+            var maxlength = 10;
+            var trimmedString = string_date.substring(0, maxlength);
+
+            setCookie("dateCookies", trimmedString);
+            $('#datecount').html(getCookie("dateCookies"));
+        }
+         //gán và lấy ra
+        if (getCookie("timeText")) {
+            $('#Timecount').html(getCookie("timeText"));
+        }
+    }
+
+    function main() {
+        cutText();
+    };
+    main();
+})();
+```
