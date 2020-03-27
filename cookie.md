@@ -51,7 +51,7 @@
             var maxlength = 10;
             var trimmedString = string_date.substring(0, maxlength);
 
-            setCookie("dateCookies", trimmedString);
+            setCookie("dateCookies", trimmedString); //setCookie("tên để gọi trong get", giá trị gán)
             $('#datecount').html(getCookie("dateCookies"));
         }
          //gán và lấy ra
