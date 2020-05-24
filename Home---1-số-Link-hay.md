@@ -1,1 +1,1 @@
-https://viblo.asia/p/cach-minh-tung-ngay-cai-thien-ki-nang-code-javascript-aWj5367ol6m?fbclid=IwAR1ToMlqwVioCA0-BOZjy4iHDNJsHCtCQnqCklvpztU2hhehVqLX0sXUHlk
+javaScript : https://viblo.asia/p/cach-minh-tung-ngay-cai-thien-ki-nang-code-javascript-aWj5367ol6m?fbclid=IwAR1ToMlqwVioCA0-BOZjy4iHDNJsHCtCQnqCklvpztU2hhehVqLX0sXUHlk
