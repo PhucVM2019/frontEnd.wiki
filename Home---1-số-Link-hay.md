@@ -10,3 +10,6 @@ Link hướng dẫn tạo editor web : https://anonystick.com/blog-developer/lab
 Format tiền trong javascript : 
 https://anonystick.com/blog-developer/tips-dinh-dang-tien-te-trong-javascript-2020042435532588
 
+
+Bắt sự kiện lắc trong mobile : https://anonystick.com/blog-developer/lab-javascript-su-dung-javascript-detect-su-kien-lac-dien-thoai-nhu-momo-zalo-N9TuDyXU
+
