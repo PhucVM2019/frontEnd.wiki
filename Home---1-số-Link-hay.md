@@ -2,3 +2,6 @@ javaScript : https://viblo.asia/p/cach-minh-tung-ngay-cai-thien-ki-nang-code-jav
 
 Link hướnh dẫn load 1 file js khác 
 https://anonystick.com/blog-developer/load-a-javascript-file-dynamically-2020041412972929?fbclid=IwAR3-s-N4CaQ7h0uHhnSZk3q-TAv6S-ewZtghWKNPHHB94lZHZx7-g_NsASo
+
+Link hướng dẫn dùng js truy cập camera mobile https://anonystick.com/blog-developer/su-dung-javascript-truy-cap-camera-sau-truoc-va-chup-man-minh-thiet-bi-di-dong-2020061162339379
+
