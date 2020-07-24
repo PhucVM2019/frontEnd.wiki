@@ -5,3 +5,4 @@ https://anonystick.com/blog-developer/load-a-javascript-file-dynamically-2020041
 
 Link hướng dẫn dùng js truy cập camera mobile https://anonystick.com/blog-developer/su-dung-javascript-truy-cap-camera-sau-truoc-va-chup-man-minh-thiet-bi-di-dong-2020061162339379
 
+Link hướng dẫn tạo editor web : https://anonystick.com/blog-developer/lab-javascstip-mot-ung-dung-nho-javascript-wysiwyg-editor-2019041911043269
