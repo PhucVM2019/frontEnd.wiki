@@ -13,3 +13,6 @@ https://anonystick.com/blog-developer/tips-dinh-dang-tien-te-trong-javascript-20
 
 Bắt sự kiện lắc trong mobile : https://anonystick.com/blog-developer/lab-javascript-su-dung-javascript-detect-su-kien-lac-dien-thoai-nhu-momo-zalo-N9TuDyXU
 
+Opp https://anonystick.com/blog-developer/prototype-la-gi-lap-trinh-huong-doi-tuong-oop-trong-javascript-2020070686855915
+
+
