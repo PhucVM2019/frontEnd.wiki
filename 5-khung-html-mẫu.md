@@ -29,19 +29,19 @@
    
 	<header class="pvm-header">
 		<div class="container pvm-fix-container">
-			<p>this is header</p>
+			<p>this is header -- tạo menu và slider ở mục này</p>
 		</div>
 	</header>
 
 	<section class="pvm-content-data">
 		<div class="container pvm-fix-container">
-			
+			//chia thành các div nhỏ theo nội dung website
 		</div>
 	</section>
 
 	<div class="pvm-footer" id="footter">
 		<div class="container pvm-fix-container">
-			<p>this is footer</p>
+			<p>this is footer - phan liên hệ các thứ :))</p>
 		</div>
 	</div>
 
@@ -52,7 +52,7 @@
     <!-- Latest compiled and minified JavaScript -->
     <script src="https://stackpath.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
     <!-- Slider https://owlcarousel2.github.io/OwlCarousel2/demos/demos.html -->
-    <script src="public/css/globale.js"></script>
+    <script src="public/js/globale.js"></script>
     <script>
           <!-- JS Mau-->
          //2019-07-22 15:35:38 PhucVM
