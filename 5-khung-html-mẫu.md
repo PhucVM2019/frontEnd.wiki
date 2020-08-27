@@ -10,11 +10,11 @@
     <link rel="icon" type="image/png" href="">
     <title>Home</title>
 	
-	<!-- CDN JQUERY UI-->
-	<link rel="stylesheet" href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/themes/smoothness/jquery-ui.css">
+    <!-- CDN JQUERY UI-->
+    <link rel="stylesheet" href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/themes/smoothness/jquery-ui.css">
     <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
-	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap-theme.min.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap-theme.min.css">
     <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css">
     <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
     <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
@@ -22,7 +22,8 @@
         <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.3/html5shiv.js"></script>
         <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
     <![endif]-->
-	<link rel="stylesheet" href="public/css/globale.css">
+    <link rel="stylesheet" href="public/css/globale.css">
+    <link rel="stylesheet" href="public/css/globale.respomsive.css">
 </head>
 <body>
    
@@ -44,15 +45,30 @@
 		</div>
 	</div>
 
-   
     <!-- CDN JQUERY -->
-	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-	<!-- CDN JQUERY UI-->
-	<script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <!-- CDN JQUERY UI-->
+    <script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js"></script>
     <!-- Latest compiled and minified JavaScript -->
-	<script src="https://stackpath.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <!-- Slider https://owlcarousel2.github.io/OwlCarousel2/demos/demos.html -->
+    <script src="public/css/globale.js"></script>
+    <script>
+          <!-- JS Mau-->
+         //2019-07-22 15:35:38 PhucVM
+         function $$(id) { return document.getElementById(id); }
+         (function () {
+             selfSearch = this;
+	     this.initHandlers = function () {
+	          //code
+	     }
 	
-	<script src="public/css/globale.js"></script>
+	     this.initForm = function () {
+                this.initHandlers();
+             } 
+	     this.initForm();
+        })();
+    </script>
 </body>
 </html>
 ```
