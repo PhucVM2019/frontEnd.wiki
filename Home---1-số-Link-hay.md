@@ -13,6 +13,11 @@ https://anonystick.com/blog-developer/tips-dinh-dang-tien-te-trong-javascript-20
 
 Bắt sự kiện lắc trong mobile : https://anonystick.com/blog-developer/lab-javascript-su-dung-javascript-detect-su-kien-lac-dien-thoai-nhu-momo-zalo-N9TuDyXU
 
+tạo capchar bằng js trong javascript :
+https://stackoverflow.com/questions/3196335/how-to-create-simple-javascript-jquery-client-side-captcha
+https://codepen.io/manishjanky/pen/eRNKLL
+---> du an da làm : http://www.fpts.com.vn/Public/js/fpts-Seminor.js?v=977715914
+
 Opp https://anonystick.com/blog-developer/prototype-la-gi-lap-trinh-huong-doi-tuong-oop-trong-javascript-2020070686855915
 
 
