@@ -20,4 +20,8 @@ https://codepen.io/manishjanky/pen/eRNKLL
 
 Opp https://anonystick.com/blog-developer/prototype-la-gi-lap-trinh-huong-doi-tuong-oop-trong-javascript-2020070686855915
 
+Js phân trang
+
+https://www.jqueryscript.net/blog/best-pagination-plugins.html
+
 
