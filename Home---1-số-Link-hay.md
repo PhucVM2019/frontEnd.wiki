@@ -24,4 +24,6 @@ Js phân trang
 
 https://www.jqueryscript.net/blog/best-pagination-plugins.html
 
+js craw Data: https://github.com/bfwg/node-tinycrawler/tree/master/lib
+
 
