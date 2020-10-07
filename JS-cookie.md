@@ -46,11 +46,15 @@
 
         //gán 
         if (getCookie("datecount") != null) {
+            //gọi : getCookie("datecount")
             $('#counttext').html(getCookie("datecount"));
+
             var string_date = $('#counttext').text();
+
             var maxlength = 10;
             var trimmedString = string_date.substring(0, maxlength);
 
+            //gán setCookie("dateCookies", trimmedString);
             setCookie("dateCookies", trimmedString); //setCookie("tên để gọi trong get", giá trị gán)
             $('#datecount').html(getCookie("dateCookies"));
         }
