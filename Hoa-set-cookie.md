@@ -1,7 +1,6 @@
+```js
 (function () {
 	
-		
-		
 		function getData(){
 			
 			//set
@@ -42,3 +41,4 @@
 	};
 	main();
 })();
+```
