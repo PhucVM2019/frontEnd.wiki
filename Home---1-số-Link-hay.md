@@ -26,4 +26,8 @@ https://www.jqueryscript.net/blog/best-pagination-plugins.html
 
 js craw Data: https://github.com/bfwg/node-tinycrawler/tree/master/lib
 
+Hiển thị lịch sử thành lập cty : http://horizontal-timeline.ycodetech.co.uk/
+                               : https://www.jqueryscript.net/tags.php?/Timeline/
+                               : https://www.jqueryscript.net/slider/Simple-jQuery-Timeline-Plugin-Timelinr.html
 
+cuộn xuống bên dưới (hiệu ứng đẹp):https://www.jqueryscript.net/animation/no-fuss-smooth-scroll.html
