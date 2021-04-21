@@ -31,3 +31,5 @@ Hiển thị lịch sử thành lập cty : http://horizontal-timeline.ycodetech
                                : https://www.jqueryscript.net/slider/Simple-jQuery-Timeline-Plugin-Timelinr.html
 
 cuộn xuống bên dưới (hiệu ứng đẹp):https://www.jqueryscript.net/animation/no-fuss-smooth-scroll.html
+
+slider Login giong binance https://www.jqueryscript.net/form/image-puzzle-slider-captcha.html
